@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Navegador X",
+      "hasCanvas": false,
+      "bodyTextLen": 611,
+      "bodyTextHash": "7279e7dc76305a2b057329cf83e446cdbbf2b77b435a6d37aa71ef898e040868",
+      "bodyTextPrefix": "X Navegador X 0.3.3-alpha Dashboard Navegar Runtime OS Mercado V",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Navegador X",
+      "hasCanvas": false,
+      "bodyTextLen": 437,
+      "bodyTextHash": "81efffda146edf09ffbc9c46a529ccbf523fe3c868fadf5f75a0efa28c6a6a52",
+      "bodyTextPrefix": "X Navegador X Dashboard Dirección RUNTIME OS Dashboard El kernel",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

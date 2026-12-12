@@ -1,0 +1,1479 @@
+{
+  "sha": "5a0b7cad0c5285fafdd8ade0898491796f2ab857",
+  "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/5a0b7cad0c5285fafdd8ade0898491796f2ab857",
+  "tree": [
+    {
+      "path": ".env.example",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c5dc0cd499e3bdc7f8f03250cacaea556aa09700",
+      "size": 665,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/c5dc0cd499e3bdc7f8f03250cacaea556aa09700"
+    },
+    {
+      "path": ".github",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "868a67d843a05d47377cb884b4f6a038ddb89deb",
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/868a67d843a05d47377cb884b4f6a038ddb89deb"
+    },
+    {
+      "path": ".github/workflows",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "44f0f817e294a2a220bfee9ba4f4b5b2d4e28a8f",
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/44f0f817e294a2a220bfee9ba4f4b5b2d4e28a8f"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e858206e13a3bc934c969fb60f27b9b4bf28a81",
+      "size": 771,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/8e858206e13a3bc934c969fb60f27b9b4bf28a81"
+    },
+    {
+      "path": ".github/workflows/deploy.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e75c38c3467c31b7379430f44392ba9c1afe8bac",
+      "size": 3847,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/e75c38c3467c31b7379430f44392ba9c1afe8bac"
+    },
+    {
+      "path": ".github/workflows/release.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c315c36cee1a06de6dea6dcc4bbec765649595ef",
+      "size": 6079,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/c315c36cee1a06de6dea6dcc4bbec765649595ef"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b7704ffe95d638847d2cc28520420064470fd28",
+      "size": 187,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/3b7704ffe95d638847d2cc28520420064470fd28"
+    },
+    {
+      "path": "ARCHITECTURE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a7887c6d556653d0025f408279c6c01be96f37f",
+      "size": 9358,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/8a7887c6d556653d0025f408279c6c01be96f37f"
+    },
+    {
+      "path": "BOOKMARKS_FEATURE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb46d2296b6d597146951f038642272a21d48e35",
+      "size": 9297,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/bb46d2296b6d597146951f038642272a21d48e35"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9014299ed773dff998f32ea1b39a6e32e9d6f4f",
+      "size": 16670,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/e9014299ed773dff998f32ea1b39a6e32e9d6f4f"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dde62959c2225eaec50b489164db7087f90105a1",
+      "size": 1077,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/dde62959c2225eaec50b489164db7087f90105a1"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "82a678dca1a6fbe84e4ddde3b9ca28fdfaaef971",
+      "size": 6427,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/82a678dca1a6fbe84e4ddde3b9ca28fdfaaef971"
+    },
+    {
+      "path": "ROADMAP.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "088f1cc06ee15f1a73499fc07912fcd62c57d569",
+      "size": 3848,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/088f1cc06ee15f1a73499fc07912fcd62c57d569"
+    },
+    {
+      "path": "STATUS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f01b88f4559ab511790029acee68ae3219a6c6a",
+      "size": 7490,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/6f01b88f4559ab511790029acee68ae3219a6c6a"
+    },
+    {
+      "path": "build",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1bc8ea1003b99d0a4c9d03031143d0ccac01694d",
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/1bc8ea1003b99d0a4c9d03031143d0ccac01694d"
+    },
+    {
+      "path": "build/icon.ico",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "182531b47f5709080b8679e4d756f1d3f7410f41",
+      "size": 31527,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/182531b47f5709080b8679e4d756f1d3f7410f41"
+    },
+    {
+      "path": "build/icon.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c75f3006bd0acfa40aaeadd03546db6923f230d5",
+      "size": 30725,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/c75f3006bd0acfa40aaeadd03546db6923f230d5"
+    },
+    {
+      "path": "bun.lock",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4820edbef5c9598a3f0fe46c7350e066622dbdcc",
+      "size": 147083,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/4820edbef5c9598a3f0fe46c7350e066622dbdcc"
+    },
+    {
+      "path": "db.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "24179b8696ad953f5997d2b7b0f128583b897968",
+      "size": 2170,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/24179b8696ad953f5997d2b7b0f128583b897968"
+    },
+    {
+      "path": "docs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "298ee89b3aa09b5498018a5508288715aff13f09",
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/298ee89b3aa09b5498018a5508288715aff13f09"
+    },
+    {
+      "path": "docs/ADR",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0107ffd74fee810e728bf447720b7899a71d15a4",
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/0107ffd74fee810e728bf447720b7899a71d15a4"
+    },
+    {
+      "path": "docs/ADR/0001-baseline-architecture-and-governance.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9cd397ad5975399ce87c8f62a2c0c0555a2d1164",
+      "size": 1944,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/9cd397ad5975399ce87c8f62a2c0c0555a2d1164"
+    },
+    {
+      "path": "docs/AUDITORIA-BLOQUE-C-2026-10-29.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e4e7623cc19cdd14f6727d833b4a2e29eb5b18f",
+      "size": 6755,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/1e4e7623cc19cdd14f6727d833b4a2e29eb5b18f"
+    },
+    {
+      "path": "docs/AUDITORIA-BLOQUE-D-2026-10-29.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92a95b5e28f7140139f031b9823e351adf8729af",
+      "size": 6235,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/92a95b5e28f7140139f031b9823e351adf8729af"
+    },
+    {
+      "path": "docs/AUDITORIA-BLOQUE-E-2026-10-29.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "316ec8ad4810cb47b526c83c74b98efee7661a2f",
+      "size": 4740,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/316ec8ad4810cb47b526c83c74b98efee7661a2f"
+    },
+    {
+      "path": "docs/AUDITORIA-BLOQUE-F-2026-10-29.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "69313f2f87bd23ef05d53d2841cfffff8ae4cfbc",
+      "size": 8449,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/69313f2f87bd23ef05d53d2841cfffff8ae4cfbc"
+    },
+    {
+      "path": "docs/DATOS-REALES.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2cebef71415ce7915949c3c21d25cbc0cc1d210f",
+      "size": 10708,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/2cebef71415ce7915949c3c21d25cbc0cc1d210f"
+    },
+    {
+      "path": "docs/FIRMA-DE-CODIGO.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3d446f59eb7507ac9b5a7e181e3769cd79ea2b6f",
+      "size": 4207,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/3d446f59eb7507ac9b5a7e181e3769cd79ea2b6f"
+    },
+    {
+      "path": "docs/GITHUB-PAGES.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ba98ad20da0d135269bff4b44a23929a7ed7d383",
+      "size": 5863,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/ba98ad20da0d135269bff4b44a23929a7ed7d383"
+    },
+    {
+      "path": "docs/RELEASE-0.3.5-alpha.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "411489631792ffd259dcd456ee4cc432e5d44330",
+      "size": 4170,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/411489631792ffd259dcd456ee4cc432e5d44330"
+    },
+    {
+      "path": "docs/RELEASE-0.3.6-alpha.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0778d1a624d36b73ed9041a586657d6530e08d1d",
+      "size": 2729,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/0778d1a624d36b73ed9041a586657d6530e08d1d"
+    },
+    {
+      "path": "docs/RELEASE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "94e54abe580fc27f0c76187f799d9b50f59c0dc4",
+      "size": 2855,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/94e54abe580fc27f0c76187f799d9b50f59c0dc4"
+    },
+    {
+      "path": "electron-builder.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e4c5dd1acbf8ac7e0fdfe2e8f3e3a8774a942aa",
+      "size": 1700,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/7e4c5dd1acbf8ac7e0fdfe2e8f3e3a8774a942aa"
+    },
+    {
+      "path": "electron",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "79146c4071659d7e009594c48e84b6ede685bb69",
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/79146c4071659d7e009594c48e84b6ede685bb69"
+    },
+    {
+      "path": "electron/adblock.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83ca838930b67f9ae74290eac4493f7d742d7ed2",
+      "size": 10809,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/83ca838930b67f9ae74290eac4493f7d742d7ed2"
+    },
+    {
+      "path": "electron/main.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "58e7d80a5630f3638181574535c8e796be914dac",
+      "size": 51500,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/58e7d80a5630f3638181574535c8e796be914dac"
+    },
+    {
+      "path": "electron/preload.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e708a04a00f9e9e832ceb5f282aa4defeb08cf34",
+      "size": 4706,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/e708a04a00f9e9e832ceb5f282aa4defeb08cf34"
+    },
+    {
+      "path": "firebase-applet-config.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "342678d9749b015cf72494c306ea2be063a65a8a",
+      "size": 422,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/342678d9749b015cf72494c306ea2be063a65a8a"
+    },
+    {
+      "path": "firebase-blueprint.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eb77aafa812b10c3cccbe61e1818a7d2d0856850",
+      "size": 2089,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/eb77aafa812b10c3cccbe61e1818a7d2d0856850"
+    },
+    {
+      "path": "firestore.rules",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be53a30f73fa43bb468823af35d43fffa8d03a51",
+      "size": 3906,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/be53a30f73fa43bb468823af35d43fffa8d03a51"
+    },
+    {
+      "path": "index.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e138d356d866ac5daf65e6064aef7eca8e5688c6",
+      "size": 1437,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/e138d356d866ac5daf65e6064aef7eca8e5688c6"
+    },
+    {
+      "path": "metadata.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4fcc075d0ef3e5d7a7fb04661ce918d5d5781a98",
+      "size": 357,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/4fcc075d0ef3e5d7a7fb04661ce918d5d5781a98"
+    },
+    {
+      "path": "package-lock.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "82c9e7e0c9e83540eacaac47e446fa41b3232343",
+      "size": 444236,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/82c9e7e0c9e83540eacaac47e446fa41b3232343"
+    },
+    {
+      "path": "package.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1669a8408cc2dd23df4fc610ca19ce7db8f8cb62",
+      "size": 2631,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/1669a8408cc2dd23df4fc610ca19ce7db8f8cb62"
+    },
+    {
+      "path": "scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e1c9aba72152b7fc03a8a5ea415948bf5e95ca9f",
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/e1c9aba72152b7fc03a8a5ea415948bf5e95ca9f"
+    },
+    {
+      "path": "scripts/__tests__",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "250d9933065caa3b8f9f15b8542d9315c75f0dda",
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/250d9933065caa3b8f9f15b8542d9315c75f0dda"
+    },
+    {
+      "path": "scripts/__tests__/release-utils.test.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "820aa94b3beb4c84de696200e6ee1365697e71ed",
+      "size": 2416,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/820aa94b3beb4c84de696200e6ee1365697e71ed"
+    },
+    {
+      "path": "scripts/build-electron.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "048c5e2298d6eb09058f874606a569d414d14592",
+      "size": 1936,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/048c5e2298d6eb09058f874606a569d414d14592"
+    },
+    {
+      "path": "scripts/check-pages-build.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d84913b8dd5fcbe953ba29306656c79244ddd286",
+      "size": 4466,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/d84913b8dd5fcbe953ba29306656c79244ddd286"
+    },
+    {
+      "path": "scripts/check-version.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cbc92b1bc84dfa5baf9f661345f1911bb8d776c6",
+      "size": 1155,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/cbc92b1bc84dfa5baf9f661345f1911bb8d776c6"
+    },
+    {
+      "path": "scripts/generate-icon.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "50252767edefe786640f101f67955a1a3fff6614",
+      "size": 3571,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/50252767edefe786640f101f67955a1a3fff6614"
+    },
+    {
+      "path": "scripts/qa-abrir-fxutury.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c27addb08a176ea6474ce6f3372a6c939b2f7e80",
+      "size": 560,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/c27addb08a176ea6474ce6f3372a6c939b2f7e80"
+    },
+    {
+      "path": "scripts/qa-accion-bloqueador-panel.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0134f8350b489c54663a962531377790b017b3c8",
+      "size": 522,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/0134f8350b489c54663a962531377790b017b3c8"
+    },
+    {
+      "path": "scripts/qa-accion-bloqueador.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4849baccc5c4c70eb03f3e18e233bb82a9323e03",
+      "size": 1238,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/4849baccc5c4c70eb03f3e18e233bb82a9323e03"
+    },
+    {
+      "path": "scripts/qa-accion-buscar-frase.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ed682a62e17643100f1c05ea291e9cca2ae8a9e",
+      "size": 599,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/3ed682a62e17643100f1c05ea291e9cca2ae8a9e"
+    },
+    {
+      "path": "scripts/qa-accion-buscar.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b29de9f145d138a9ecf9ec781a372867c45cb278",
+      "size": 632,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/b29de9f145d138a9ecf9ec781a372867c45cb278"
+    },
+    {
+      "path": "scripts/qa-accion-dashboard.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b4e9211c17f7b9b522e8297836070fcab3a9a20",
+      "size": 548,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/3b4e9211c17f7b9b522e8297836070fcab3a9a20"
+    },
+    {
+      "path": "scripts/qa-accion-descarga.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ef37b29b416f647105f9b257c76d7b4f72ed863",
+      "size": 701,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/3ef37b29b416f647105f9b257c76d7b4f72ed863"
+    },
+    {
+      "path": "scripts/qa-accion-diagnostico.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f8e650487bd42b36bb7c5c2be50846ace408ab1",
+      "size": 677,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/6f8e650487bd42b36bb7c5c2be50846ace408ab1"
+    },
+    {
+      "path": "scripts/qa-accion-navegar.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "106a6f6a69352cab5c9666043b97c94d5b59c333",
+      "size": 775,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/106a6f6a69352cab5c9666043b97c94d5b59c333"
+    },
+    {
+      "path": "scripts/qa-accion-proxy.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ccdf0db226e9134d8427e0e1b0b9ab0d1226ada6",
+      "size": 870,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/ccdf0db226e9134d8427e0e1b0b9ab0d1226ada6"
+    },
+    {
+      "path": "scripts/qa-accion-red.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5221df786fb744be4889c6870360f754b11c9f1a",
+      "size": 557,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/5221df786fb744be4889c6870360f754b11c9f1a"
+    },
+    {
+      "path": "scripts/qa-accion-ruta-pestana.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d91e7471d381caaecc3325b8149604e8f1f1de0f",
+      "size": 1504,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/d91e7471d381caaecc3325b8149604e8f1f1de0f"
+    },
+    {
+      "path": "scripts/qa-accion-titularidad.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "52ba931f23d615f46296cabda08a9751bd3f4284",
+      "size": 773,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/52ba931f23d615f46296cabda08a9751bd3f4284"
+    },
+    {
+      "path": "scripts/qa-blacknode-cerrar.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "746d95843cb4e1235ae3e2c6c05571dde8ac2ce7",
+      "size": 401,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/746d95843cb4e1235ae3e2c6c05571dde8ac2ce7"
+    },
+    {
+      "path": "scripts/qa-blacknode-estado.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "854957217094292ba7304298abcafbffb13e22f3",
+      "size": 916,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/854957217094292ba7304298abcafbffb13e22f3"
+    },
+    {
+      "path": "scripts/qa-blacknode-navegar.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a257d727b0ac48539ea7e5f09a61093518300a57",
+      "size": 945,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/a257d727b0ac48539ea7e5f09a61093518300a57"
+    },
+    {
+      "path": "scripts/qa-console.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d33af2ceadbfd76fc02d0f73a953f70ac7c96f4f",
+      "size": 4546,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/d33af2ceadbfd76fc02d0f73a953f70ac7c96f4f"
+    },
+    {
+      "path": "scripts/qa-foco.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6db4f2a137ee1bfccdd94eaaf06becb8e0e2ef89",
+      "size": 2405,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/6db4f2a137ee1bfccdd94eaaf06becb8e0e2ef89"
+    },
+    {
+      "path": "scripts/qa-fxutury-clic.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "27ee773188a4e626080fc3cd69f5ff6b17519244",
+      "size": 732,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/27ee773188a4e626080fc3cd69f5ff6b17519244"
+    },
+    {
+      "path": "scripts/qa-fxutury-clic2.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ddad340296caceb1a4b2ebfe9d62e8fa2070bd39",
+      "size": 788,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/ddad340296caceb1a4b2ebfe9d62e8fa2070bd39"
+    },
+    {
+      "path": "scripts/qa-fxutury-diagnostico.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cdc321bfcff18124bbdf0d04eb0be7dae6b6f3c1",
+      "size": 1531,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/cdc321bfcff18124bbdf0d04eb0be7dae6b6f3c1"
+    },
+    {
+      "path": "scripts/qa-fxutury-fallos.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f848cbd620d296e39b5305e349961b74bec96475",
+      "size": 629,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/f848cbd620d296e39b5305e349961b74bec96475"
+    },
+    {
+      "path": "scripts/qa-fxutury-flujo.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a55e3b730bae56d5ac1bb7f37cfc28dd128db3a9",
+      "size": 1180,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/a55e3b730bae56d5ac1bb7f37cfc28dd128db3a9"
+    },
+    {
+      "path": "scripts/qa-fxutury-forzar-opacidad.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "53616eff7a33b3365d4bc6e2a6cdcb9cc4284565",
+      "size": 561,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/53616eff7a33b3365d4bc6e2a6cdcb9cc4284565"
+    },
+    {
+      "path": "scripts/qa-fxutury-hidratacion.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b5d565be3b1b77580fcf428fb93418c55b63c71",
+      "size": 878,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/6b5d565be3b1b77580fcf428fb93418c55b63c71"
+    },
+    {
+      "path": "scripts/qa-fxutury-montaje.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e67d8bad9f41306acff7c9ebbb70426c64bb7742",
+      "size": 812,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/e67d8bad9f41306acff7c9ebbb70426c64bb7742"
+    },
+    {
+      "path": "scripts/qa-fxutury-recargar.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00f1ef3899f07432dd544e3d92e05d893e045be0",
+      "size": 105,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/00f1ef3899f07432dd544e3d92e05d893e045be0"
+    },
+    {
+      "path": "scripts/qa-fxutury-recursos.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0070b0e313b169fd2dc0945c359c936da3cf0793",
+      "size": 882,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/0070b0e313b169fd2dc0945c359c936da3cf0793"
+    },
+    {
+      "path": "scripts/qa-screenshot.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b668649375f0dec1fe847c3ee78e02be423f2b2",
+      "size": 4615,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/8b668649375f0dec1fe847c3ee78e02be423f2b2"
+    },
+    {
+      "path": "scripts/release-utils.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "23f8454ef1a430fe6540ada2716fd0294c776e3e",
+      "size": 2126,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/23f8454ef1a430fe6540ada2716fd0294c776e3e"
+    },
+    {
+      "path": "security_spec.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08b9a9d6a56e68236876aec9ee6d052f40f5b61c",
+      "size": 1521,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/08b9a9d6a56e68236876aec9ee6d052f40f5b61c"
+    },
+    {
+      "path": "seeds",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0dd83d4051d99627a69d71cba93fdeb1de7a3765",
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/0dd83d4051d99627a69d71cba93fdeb1de7a3765"
+    },
+    {
+      "path": "seeds/aiPreferences.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "646d128ac5e0f3d28c087c552847a426eb010953",
+      "size": 342,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/646d128ac5e0f3d28c087c552847a426eb010953"
+    },
+    {
+      "path": "seeds/browsingSessions.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e0fd6cfdec225d9d06316c3f3563a88d461f59d",
+      "size": 211,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/4e0fd6cfdec225d9d06316c3f3563a88d461f59d"
+    },
+    {
+      "path": "seeds/vpnServers.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "58531060573dc00acdda2fb2f8ee5a6c5b5309f7",
+      "size": 1201,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/58531060573dc00acdda2fb2f8ee5a6c5b5309f7"
+    },
+    {
+      "path": "server.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "10a48aa34af1a5d473a2fc0462e608cfa729663e",
+      "size": 11202,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/10a48aa34af1a5d473a2fc0462e608cfa729663e"
+    },
+    {
+      "path": "server",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3907e25e281461902dbb32f50a08e58778671217",
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/3907e25e281461902dbb32f50a08e58778671217"
+    },
+    {
+      "path": "server/__tests__",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6a50318c5dcccc0eb5ea66efb0e8cd16fe646c63",
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/6a50318c5dcccc0eb5ea66efb0e8cd16fe646c63"
+    },
+    {
+      "path": "server/__tests__/guardrails.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "28f55a0e11d7da417c6d3e5a0491c63ab184a2e7",
+      "size": 7360,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/28f55a0e11d7da417c6d3e5a0491c63ab184a2e7"
+    },
+    {
+      "path": "server/gemini.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd7f7d63a2276322deb439e0514bfc9d3a1dfe97",
+      "size": 1616,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/dd7f7d63a2276322deb439e0514bfc9d3a1dfe97"
+    },
+    {
+      "path": "server/guardrails.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "817e29021948fe225d31470cd3bc567cc4735108",
+      "size": 8880,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/817e29021948fe225d31470cd3bc567cc4735108"
+    },
+    {
+      "path": "src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e5be40a15f2f79b6c6506a558e972b96f999e6e4",
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/e5be40a15f2f79b6c6506a558e972b96f999e6e4"
+    },
+    {
+      "path": "src/App.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d270a676a0f36838d8d36f1f5f242f9346829a35",
+      "size": 72123,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/d270a676a0f36838d8d36f1f5f242f9346829a35"
+    },
+    {
+      "path": "src/__tests__",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "50e7105f4f9baddc3c00ca96beb19c0ca1555843",
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/50e7105f4f9baddc3c00ca96beb19c0ca1555843"
+    },
+    {
+      "path": "src/__tests__/App.smoke.test.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e1c9b98ded31f1e066f0b01da8f52c1d62caf84b",
+      "size": 4558,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/e1c9b98ded31f1e066f0b01da8f52c1d62caf84b"
+    },
+    {
+      "path": "src/components",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d114c012ac40e1e505e70709cdd64739713631eb",
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/d114c012ac40e1e505e70709cdd64739713631eb"
+    },
+    {
+      "path": "src/components/AIActivityFeed.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41f3f45d7b67460872857c93f73aedf4a668100c",
+      "size": 8213,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/41f3f45d7b67460872857c93f73aedf4a668100c"
+    },
+    {
+      "path": "src/components/AIChat.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b6fc7d00009b3c566d7cce228feb74c4013fd25",
+      "size": 27167,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/8b6fc7d00009b3c566d7cce228feb74c4013fd25"
+    },
+    {
+      "path": "src/components/AdBlockerPanel.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a9a35275c98476be49bb65e4844ded7e8b77d207",
+      "size": 13791,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/a9a35275c98476be49bb65e4844ded7e8b77d207"
+    },
+    {
+      "path": "src/components/AdminPanel.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d4dcdb82fef8723220a989cc6e15628964af2f0",
+      "size": 30142,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/8d4dcdb82fef8723220a989cc6e15628964af2f0"
+    },
+    {
+      "path": "src/components/AiEngineSettings.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "34a18a58698084b17ecdec60b3daf74593ddb3ee",
+      "size": 6459,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/34a18a58698084b17ecdec60b3daf74593ddb3ee"
+    },
+    {
+      "path": "src/components/BookmarkButton.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c222e9ad3163c379d2a913a243a40ba71b99df3e",
+      "size": 3365,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/c222e9ad3163c379d2a913a243a40ba71b99df3e"
+    },
+    {
+      "path": "src/components/BookmarksView.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "576fec9ea219217e2655bda355c304ed3c4e6b8c",
+      "size": 11894,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/576fec9ea219217e2655bda355c304ed3c4e6b8c"
+    },
+    {
+      "path": "src/components/BrowserMaskedPage.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e298bfd7db5e05bffb1df1c03ffbff75bdf709d",
+      "size": 14144,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/8e298bfd7db5e05bffb1df1c03ffbff75bdf709d"
+    },
+    {
+      "path": "src/components/BrowserViewport.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41df8c493da48ecb7994220f02e3d9d1fcdb4571",
+      "size": 20689,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/41df8c493da48ecb7994220f02e3d9d1fcdb4571"
+    },
+    {
+      "path": "src/components/ConnectionPanel.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d506bbb68330230f77a1962c7df1b3b2e5c97a23",
+      "size": 3467,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/d506bbb68330230f77a1962c7df1b3b2e5c97a23"
+    },
+    {
+      "path": "src/components/ConnectionStatus.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1dfe0356e0dde93ab67ecb3a529ce3257092a377",
+      "size": 2915,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/1dfe0356e0dde93ab67ecb3a529ce3257092a377"
+    },
+    {
+      "path": "src/components/DashboardView.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a1d8a4b86d724a3068e1f2deca72d1e9dbd6eb4",
+      "size": 23534,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/9a1d8a4b86d724a3068e1f2deca72d1e9dbd6eb4"
+    },
+    {
+      "path": "src/components/DesktopTitleBar.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4649fc9e212b8fd500c5689fe1edee341acc8761",
+      "size": 3559,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/4649fc9e212b8fd500c5689fe1edee341acc8761"
+    },
+    {
+      "path": "src/components/DownloadManager.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "444a6d093ba03a4aefbe4b050f083e34f245a5cd",
+      "size": 23403,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/444a6d093ba03a4aefbe4b050f083e34f245a5cd"
+    },
+    {
+      "path": "src/components/ErrorBoundary.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c70ea3be7a9c3ea3ec52ea00a46f42753b4c80a",
+      "size": 3553,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/3c70ea3be7a9c3ea3ec52ea00a46f42753b4c80a"
+    },
+    {
+      "path": "src/components/HomeView.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8bc5ccd7a4dd97a0deed3767c6720a23549681fd",
+      "size": 4850,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/8bc5ccd7a4dd97a0deed3767c6720a23549681fd"
+    },
+    {
+      "path": "src/components/MarketplaceView.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d6fde797968e94071bc6ee7cb02bf83e6005564b",
+      "size": 4314,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/d6fde797968e94071bc6ee7cb02bf83e6005564b"
+    },
+    {
+      "path": "src/components/MinerConsentModal.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "43c128ae3ddf5ff37dc4e7bb294cf0e36d4126d9",
+      "size": 4804,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/43c128ae3ddf5ff37dc4e7bb294cf0e36d4126d9"
+    },
+    {
+      "path": "src/components/MinerDashboard.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93b98bedc19e247a0dd291c068a39db92951d3ef",
+      "size": 16091,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/93b98bedc19e247a0dd291c068a39db92951d3ef"
+    },
+    {
+      "path": "src/components/NetworkPanel.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e5e5ebbe02a781e7dd229018d984f7f5a9781f6a",
+      "size": 18699,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/e5e5ebbe02a781e7dd229018d984f7f5a9781f6a"
+    },
+    {
+      "path": "src/components/OwnershipPanel.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "39284846f418fedb38c544c74a182db2a51a4923",
+      "size": 12581,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/39284846f418fedb38c544c74a182db2a51a4923"
+    },
+    {
+      "path": "src/components/PrivacyShield.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47a0870841c0e34168713b3ed1bb1ebef778305d",
+      "size": 17665,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/47a0870841c0e34168713b3ed1bb1ebef778305d"
+    },
+    {
+      "path": "src/components/PrivacyToast.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd4f62faa63eb220371121f167de1fbfc7a34bc2",
+      "size": 5652,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/dd4f62faa63eb220371121f167de1fbfc7a34bc2"
+    },
+    {
+      "path": "src/components/QuickActions.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2bb9752a458b84a8a7125367418c041141e32569",
+      "size": 6735,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/2bb9752a458b84a8a7125367418c041141e32569"
+    },
+    {
+      "path": "src/components/QuickStats.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87e2639bac73e9a337fc5ae86bdd798232c51bbb",
+      "size": 7550,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/87e2639bac73e9a337fc5ae86bdd798232c51bbb"
+    },
+    {
+      "path": "src/components/RuntimeInspector.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "250a463abd8e7030ffe27097df9269c0204bf4aa",
+      "size": 27248,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/250a463abd8e7030ffe27097df9269c0204bf4aa"
+    },
+    {
+      "path": "src/components/SessionTabBar.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2dbc44c76b014d6ccd21026a80bef195336e43be",
+      "size": 7133,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/2dbc44c76b014d6ccd21026a80bef195336e43be"
+    },
+    {
+      "path": "src/components/SimulationNotice.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "38fe23eed9716f12451e3abba652f29aa2dd3e7d",
+      "size": 1339,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/38fe23eed9716f12451e3abba652f29aa2dd3e7d"
+    },
+    {
+      "path": "src/components/TabResourceMonitor.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f76e46102a38b829387d1324da059e97c945d9f",
+      "size": 9572,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/9f76e46102a38b829387d1324da059e97c945d9f"
+    },
+    {
+      "path": "src/components/ThemeSelector.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b732d1a83c1d2b9b96c946919ce107005a2939e7",
+      "size": 14176,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/b732d1a83c1d2b9b96c946919ce107005a2939e7"
+    },
+    {
+      "path": "src/components/ThreatProtection.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c64b47bf46da420635c01f3be4640e741213475f",
+      "size": 3732,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/c64b47bf46da420635c01f3be4640e741213475f"
+    },
+    {
+      "path": "src/components/TranslationModal.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "757564b48f434f1b66fd44361e5a0a8d15680e8e",
+      "size": 10429,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/757564b48f434f1b66fd44361e5a0a8d15680e8e"
+    },
+    {
+      "path": "src/components/URLAutocomplete.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1cf03068a625cfbf1194ffd622aa72a73551ddc4",
+      "size": 6518,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/1cf03068a625cfbf1194ffd622aa72a73551ddc4"
+    },
+    {
+      "path": "src/components/VPNDashboard.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a4946ef75282baac1fb1f4d606af7ddd4cbad304",
+      "size": 8157,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/a4946ef75282baac1fb1f4d606af7ddd4cbad304"
+    },
+    {
+      "path": "src/components/XRayDOMInspector.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f4df2a9596921863ec7a02c3319696835710101",
+      "size": 24795,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/5f4df2a9596921863ec7a02c3319696835710101"
+    },
+    {
+      "path": "src/components/__tests__",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "433e7f3fae6660a55362e4353ec9f4edff4aca69",
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/433e7f3fae6660a55362e4353ec9f4edff4aca69"
+    },
+    {
+      "path": "src/components/__tests__/SessionTabBar.test.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "84aafc9b29adbf937ccfbf10547427fd73dbec77",
+      "size": 3524,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/84aafc9b29adbf937ccfbf10547427fd73dbec77"
+    },
+    {
+      "path": "src/hooks",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "abbd974e5c7a56ec7baeb86214d1eae58c870c8a",
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/abbd974e5c7a56ec7baeb86214d1eae58c870c8a"
+    },
+    {
+      "path": "src/hooks/useMiner.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "012fe8578185169459914ad4f7a331031cffbd7d",
+      "size": 1242,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/012fe8578185169459914ad4f7a331031cffbd7d"
+    },
+    {
+      "path": "src/hooks/useNativeDownloads.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9506dd9cf42f63f3c1278ba6541689003211c0af",
+      "size": 4340,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/9506dd9cf42f63f3c1278ba6541689003211c0af"
+    },
+    {
+      "path": "src/index.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ef078f2f55b3e0988d7e91e3be4576cefac3ed3",
+      "size": 5004,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/5ef078f2f55b3e0988d7e91e3be4576cefac3ed3"
+    },
+    {
+      "path": "src/kernel",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "73d286314862941ba6c34429854fbb0d92c4b35e",
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/73d286314862941ba6c34429854fbb0d92c4b35e"
+    },
+    {
+      "path": "src/kernel/BrowserKernel.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1dfa7c467aed804c9f0b3767d5ae6759a531152a",
+      "size": 9463,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/1dfa7c467aed804c9f0b3767d5ae6759a531152a"
+    },
+    {
+      "path": "src/kernel/CapabilityRegistry.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19ff541b2d37a6e4dc6630a2738e1abd6f97d752",
+      "size": 3241,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/19ff541b2d37a6e4dc6630a2738e1abd6f97d752"
+    },
+    {
+      "path": "src/kernel/EventBus.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b18575c6b0287d49c9d4104c5723a2425bc7637",
+      "size": 1291,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/4b18575c6b0287d49c9d4104c5723a2425bc7637"
+    },
+    {
+      "path": "src/kernel/InvocationEngine.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "965191811d299c55cf50dfb674fe13570e8c293b",
+      "size": 4415,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/965191811d299c55cf50dfb674fe13570e8c293b"
+    },
+    {
+      "path": "src/kernel/PolicyEngine.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e0d5a7c8a53b950d9144fcca704e30c99f263ca7",
+      "size": 3008,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/e0d5a7c8a53b950d9144fcca704e30c99f263ca7"
+    },
+    {
+      "path": "src/kernel/ProcessManager.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0e51a949e0d79a80efb7dbac2e447e8a626435c",
+      "size": 2056,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/b0e51a949e0d79a80efb7dbac2e447e8a626435c"
+    },
+    {
+      "path": "src/kernel/ProviderResolver.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4cd51b8a295e1180b70a16e5fdf4e33acbf5fc50",
+      "size": 1603,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/4cd51b8a295e1180b70a16e5fdf4e33acbf5fc50"
+    },
+    {
+      "path": "src/kernel/ResourceManager.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ffbaf112031c075a7fccf55174722a14f8889a9",
+      "size": 2222,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/2ffbaf112031c075a7fccf55174722a14f8889a9"
+    },
+    {
+      "path": "src/kernel/RuntimeIntrospection.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "50e60fb966f9077a90a8a59ea5ab39558c0861fc",
+      "size": 4795,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/50e60fb966f9077a90a8a59ea5ab39558c0861fc"
+    },
+    {
+      "path": "src/kernel/RuntimeMetrics.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d2eac78e163e47e498a7e67ff543e205b9c86a0c",
+      "size": 2781,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/d2eac78e163e47e498a7e67ff543e205b9c86a0c"
+    },
+    {
+      "path": "src/kernel/RuntimeScheduler.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f5022e03e68df2193b235d2fecb76aaeedb0f93",
+      "size": 7051,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/5f5022e03e68df2193b235d2fecb76aaeedb0f93"
+    },
+    {
+      "path": "src/kernel/contracts.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f741ca9c6dd366e8805ee9f77f70959591bdd2f",
+      "size": 3425,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/9f741ca9c6dd366e8805ee9f77f70959591bdd2f"
+    },
+    {
+      "path": "src/kernel/types.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c0e0ed270b05e66b0fda2283518a7ce6b7a9e408",
+      "size": 3201,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/c0e0ed270b05e66b0fda2283518a7ce6b7a9e408"
+    },
+    {
+      "path": "src/lib",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d67cf0ad159df550abb5a71279f8fe0558cc6cec",
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/d67cf0ad159df550abb5a71279f8fe0558cc6cec"
+    },
+    {
+      "path": "src/lib/__tests__",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ed9c8d093ec71f5efcd9549f1b2917a161575008",
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/ed9c8d093ec71f5efcd9549f1b2917a161575008"
+    },
+    {
+      "path": "src/lib/__tests__/a11y.test.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "10efdc9181c96ff42cb54af14b3c7fd9fdb67d59",
+      "size": 2497,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/10efdc9181c96ff42cb54af14b3c7fd9fdb67d59"
+    },
+    {
+      "path": "src/lib/__tests__/clipboard.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b891d2f58611f0db81ad716d018ccaa60d00392",
+      "size": 3269,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/9b891d2f58611f0db81ad716d018ccaa60d00392"
+    },
+    {
+      "path": "src/lib/__tests__/navigation.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1cee42c6607ca2bb9b5aa44fbff4adbf34c9d25",
+      "size": 2596,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/b1cee42c6607ca2bb9b5aa44fbff4adbf34c9d25"
+    },
+    {
+      "path": "src/lib/__tests__/pageTranslation.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8066905c5c43429fe8f66b21c52faa9d5291690c",
+      "size": 5724,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/8066905c5c43429fe8f66b21c52faa9d5291690c"
+    },
+    {
+      "path": "src/lib/a11y.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e889c7e6e29cff8555b0f2dc39ac7a4d4dde2916",
+      "size": 4152,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/e889c7e6e29cff8555b0f2dc39ac7a4d4dde2916"
+    },
+    {
+      "path": "src/lib/aiClient.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "750d9fed09af1f028f35902565d7d101bb1a69f8",
+      "size": 3850,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/750d9fed09af1f028f35902565d7d101bb1a69f8"
+    },
+    {
+      "path": "src/lib/bookmarksService.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "651cea127099318ab639551ea883c312ff72d56b",
+      "size": 7754,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/651cea127099318ab639551ea883c312ff72d56b"
+    },
+    {
+      "path": "src/lib/clipboard.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "53c409f1c2dd9ce7fc204cf48e8f8c7dc7e43492",
+      "size": 3071,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/53c409f1c2dd9ce7fc204cf48e8f8c7dc7e43492"
+    },
+    {
+      "path": "src/lib/desktop.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8e43edbf224dd469c4e80519ddbad55f87abf5e",
+      "size": 2125,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/e8e43edbf224dd469c4e80519ddbad55f87abf5e"
+    },
+    {
+      "path": "src/lib/firebase.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd8062a90bf3f4ada3a37aeaa5c690d377e9032d",
+      "size": 4813,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/fd8062a90bf3f4ada3a37aeaa5c690d377e9032d"
+    },
+    {
+      "path": "src/lib/idbSession.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0cf047c5a122339fdeff26cc0d8c7772c8ba76d7",
+      "size": 3700,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/0cf047c5a122339fdeff26cc0d8c7772c8ba76d7"
+    },
+    {
+      "path": "src/lib/navigation.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b30341cdae41935d8378e3e16e0ceedfc76a093",
+      "size": 4229,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/0b30341cdae41935d8378e3e16e0ceedfc76a093"
+    },
+    {
+      "path": "src/lib/pageTranslation.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "69502eeae5a6e2a54745e15e3928cdfaf10f6908",
+      "size": 10952,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/69502eeae5a6e2a54745e15e3928cdfaf10f6908"
+    },
+    {
+      "path": "src/lib/sessionPersistenceService.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9380dc37c6bb25586dfbe9bf26e53a2a2bd28ad0",
+      "size": 4215,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/9380dc37c6bb25586dfbe9bf26e53a2a2bd28ad0"
+    },
+    {
+      "path": "src/lib/utils.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2819a830d242f11fda91c4e8951794ab815cec77",
+      "size": 169,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/2819a830d242f11fda91c4e8951794ab815cec77"
+    },
+    {
+      "path": "src/lib/version.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e40f8f6183236157cf3634b87c6027a25df63c6",
+      "size": 650,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/3e40f8f6183236157cf3634b87c6027a25df63c6"
+    },
+    {
+      "path": "src/main.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f28bfdcf2b964b6cae437df7add2aff1525c2afd",
+      "size": 534,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/f28bfdcf2b964b6cae437df7add2aff1525c2afd"
+    },
+    {
+      "path": "src/plugins",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "155f7977c9c79ff116b9fd8f28feaa254f1d1a9d",
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/155f7977c9c79ff116b9fd8f28feaa254f1d1a9d"
+    },
+    {
+      "path": "src/plugins/DownloadServicePlugin.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ee7f4fcdce81d8eb0755f77685c14e617bded48",
+      "size": 3219,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/1ee7f4fcdce81d8eb0755f77685c14e617bded48"
+    },
+    {
+      "path": "src/plugins/PrivacyServicePlugin.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3d06647e5c6dd067a4d83aa6effea4a04255edb4",
+      "size": 2767,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/3d06647e5c6dd067a4d83aa6effea4a04255edb4"
+    },
+    {
+      "path": "src/plugins/manifests",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cf996d627211b257e7c966c6d4118c04ae0e78bf",
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/cf996d627211b257e7c966c6d4118c04ae0e78bf"
+    },
+    {
+      "path": "src/plugins/manifests/downloadService.manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dbd64075a9130288977d926caf450f5e5a9ba6e0",
+      "size": 1785,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/dbd64075a9130288977d926caf450f5e5a9ba6e0"
+    },
+    {
+      "path": "src/plugins/manifests/privacyService.manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb88e7eb0242597359bf430d2297ca95733bd58c",
+      "size": 1566,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/fb88e7eb0242597359bf430d2297ca95733bd58c"
+    },
+    {
+      "path": "src/providers",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b6483c23af9701f655ca6b2aac0b5cb8303f7e97",
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/b6483c23af9701f655ca6b2aac0b5cb8303f7e97"
+    },
+    {
+      "path": "src/providers/NetworkProviders.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e5600af4a79375968eaa919a165644128ef5c00",
+      "size": 2513,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/3e5600af4a79375968eaa919a165644128ef5c00"
+    },
+    {
+      "path": "src/test",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b90f1d77293b1648e5c38a0a856e55440d04f80e",
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/b90f1d77293b1648e5c38a0a856e55440d04f80e"
+    },
+    {
+      "path": "src/test/setup.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "246abf1300f35c5d007da02c5e3b0f40f0cc3beb",
+      "size": 450,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/246abf1300f35c5d007da02c5e3b0f40f0cc3beb"
+    },
+    {
+      "path": "src/types",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7e4458af87f34d516d4338fe84efedf4be2189f0",
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/7e4458af87f34d516d4338fe84efedf4be2189f0"
+    },
+    {
+      "path": "src/types/desktop.d.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "904fe388ec88bdc5dbd3f4ec978ccf7ecc868e3f",
+      "size": 6700,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/904fe388ec88bdc5dbd3f4ec978ccf7ecc868e3f"
+    },
+    {
+      "path": "src/vite-env.d.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c324251f16a17636c234db0b960f49afb240d987",
+      "size": 233,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/c324251f16a17636c234db0b960f49afb240d987"
+    },
+    {
+      "path": "tsconfig.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d88f175b08822f946e8333471fd7fec70ffffff2",
+      "size": 508,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/d88f175b08822f946e8333471fd7fec70ffffff2"
+    },
+    {
+      "path": "vite.config.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "03854709e39a5dc0764e302163b8e487fdad17f2",
+      "size": 2847,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/03854709e39a5dc0764e302163b8e487fdad17f2"
+    },
+    {
+      "path": "vitest.config.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "04ae33cf531268b9c90f8157a22c43d6899e5764",
+      "size": 833,
+      "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/04ae33cf531268b9c90f8157a22c43d6899e5764"
+    }
+  ],
+  "truncated": false
+}

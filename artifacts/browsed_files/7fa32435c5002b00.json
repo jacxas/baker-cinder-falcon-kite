@@ -1,0 +1,210 @@
+[
+  {
+    "name": "App.tsx",
+    "path": "src/App.tsx",
+    "sha": "d270a676a0f36838d8d36f1f5f242f9346829a35",
+    "size": 72123,
+    "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/contents/src/App.tsx?ref=main",
+    "html_url": "https://github.com/jacxas/NAVEGADOR-X/blob/main/src/App.tsx",
+    "git_url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/d270a676a0f36838d8d36f1f5f242f9346829a35",
+    "download_url": "https://raw.githubusercontent.com/jacxas/NAVEGADOR-X/main/src/App.tsx",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jacxas/NAVEGADOR-X/contents/src/App.tsx?ref=main",
+      "git": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/d270a676a0f36838d8d36f1f5f242f9346829a35",
+      "html": "https://github.com/jacxas/NAVEGADOR-X/blob/main/src/App.tsx"
+    }
+  },
+  {
+    "name": "__tests__",
+    "path": "src/__tests__",
+    "sha": "50e7105f4f9baddc3c00ca96beb19c0ca1555843",
+    "size": 0,
+    "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/contents/src/__tests__?ref=main",
+    "html_url": "https://github.com/jacxas/NAVEGADOR-X/tree/main/src/__tests__",
+    "git_url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/50e7105f4f9baddc3c00ca96beb19c0ca1555843",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/jacxas/NAVEGADOR-X/contents/src/__tests__?ref=main",
+      "git": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/50e7105f4f9baddc3c00ca96beb19c0ca1555843",
+      "html": "https://github.com/jacxas/NAVEGADOR-X/tree/main/src/__tests__"
+    }
+  },
+  {
+    "name": "components",
+    "path": "src/components",
+    "sha": "d114c012ac40e1e505e70709cdd64739713631eb",
+    "size": 0,
+    "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/contents/src/components?ref=main",
+    "html_url": "https://github.com/jacxas/NAVEGADOR-X/tree/main/src/components",
+    "git_url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/d114c012ac40e1e505e70709cdd64739713631eb",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/jacxas/NAVEGADOR-X/contents/src/components?ref=main",
+      "git": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/d114c012ac40e1e505e70709cdd64739713631eb",
+      "html": "https://github.com/jacxas/NAVEGADOR-X/tree/main/src/components"
+    }
+  },
+  {
+    "name": "hooks",
+    "path": "src/hooks",
+    "sha": "abbd974e5c7a56ec7baeb86214d1eae58c870c8a",
+    "size": 0,
+    "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/contents/src/hooks?ref=main",
+    "html_url": "https://github.com/jacxas/NAVEGADOR-X/tree/main/src/hooks",
+    "git_url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/abbd974e5c7a56ec7baeb86214d1eae58c870c8a",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/jacxas/NAVEGADOR-X/contents/src/hooks?ref=main",
+      "git": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/abbd974e5c7a56ec7baeb86214d1eae58c870c8a",
+      "html": "https://github.com/jacxas/NAVEGADOR-X/tree/main/src/hooks"
+    }
+  },
+  {
+    "name": "index.css",
+    "path": "src/index.css",
+    "sha": "5ef078f2f55b3e0988d7e91e3be4576cefac3ed3",
+    "size": 5004,
+    "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/contents/src/index.css?ref=main",
+    "html_url": "https://github.com/jacxas/NAVEGADOR-X/blob/main/src/index.css",
+    "git_url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/5ef078f2f55b3e0988d7e91e3be4576cefac3ed3",
+    "download_url": "https://raw.githubusercontent.com/jacxas/NAVEGADOR-X/main/src/index.css",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jacxas/NAVEGADOR-X/contents/src/index.css?ref=main",
+      "git": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/5ef078f2f55b3e0988d7e91e3be4576cefac3ed3",
+      "html": "https://github.com/jacxas/NAVEGADOR-X/blob/main/src/index.css"
+    }
+  },
+  {
+    "name": "kernel",
+    "path": "src/kernel",
+    "sha": "73d286314862941ba6c34429854fbb0d92c4b35e",
+    "size": 0,
+    "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/contents/src/kernel?ref=main",
+    "html_url": "https://github.com/jacxas/NAVEGADOR-X/tree/main/src/kernel",
+    "git_url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/73d286314862941ba6c34429854fbb0d92c4b35e",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/jacxas/NAVEGADOR-X/contents/src/kernel?ref=main",
+      "git": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/73d286314862941ba6c34429854fbb0d92c4b35e",
+      "html": "https://github.com/jacxas/NAVEGADOR-X/tree/main/src/kernel"
+    }
+  },
+  {
+    "name": "lib",
+    "path": "src/lib",
+    "sha": "d67cf0ad159df550abb5a71279f8fe0558cc6cec",
+    "size": 0,
+    "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/contents/src/lib?ref=main",
+    "html_url": "https://github.com/jacxas/NAVEGADOR-X/tree/main/src/lib",
+    "git_url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/d67cf0ad159df550abb5a71279f8fe0558cc6cec",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/jacxas/NAVEGADOR-X/contents/src/lib?ref=main",
+      "git": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/d67cf0ad159df550abb5a71279f8fe0558cc6cec",
+      "html": "https://github.com/jacxas/NAVEGADOR-X/tree/main/src/lib"
+    }
+  },
+  {
+    "name": "main.tsx",
+    "path": "src/main.tsx",
+    "sha": "f28bfdcf2b964b6cae437df7add2aff1525c2afd",
+    "size": 534,
+    "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/contents/src/main.tsx?ref=main",
+    "html_url": "https://github.com/jacxas/NAVEGADOR-X/blob/main/src/main.tsx",
+    "git_url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/f28bfdcf2b964b6cae437df7add2aff1525c2afd",
+    "download_url": "https://raw.githubusercontent.com/jacxas/NAVEGADOR-X/main/src/main.tsx",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jacxas/NAVEGADOR-X/contents/src/main.tsx?ref=main",
+      "git": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/f28bfdcf2b964b6cae437df7add2aff1525c2afd",
+      "html": "https://github.com/jacxas/NAVEGADOR-X/blob/main/src/main.tsx"
+    }
+  },
+  {
+    "name": "plugins",
+    "path": "src/plugins",
+    "sha": "155f7977c9c79ff116b9fd8f28feaa254f1d1a9d",
+    "size": 0,
+    "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/contents/src/plugins?ref=main",
+    "html_url": "https://github.com/jacxas/NAVEGADOR-X/tree/main/src/plugins",
+    "git_url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/155f7977c9c79ff116b9fd8f28feaa254f1d1a9d",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/jacxas/NAVEGADOR-X/contents/src/plugins?ref=main",
+      "git": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/155f7977c9c79ff116b9fd8f28feaa254f1d1a9d",
+      "html": "https://github.com/jacxas/NAVEGADOR-X/tree/main/src/plugins"
+    }
+  },
+  {
+    "name": "providers",
+    "path": "src/providers",
+    "sha": "b6483c23af9701f655ca6b2aac0b5cb8303f7e97",
+    "size": 0,
+    "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/contents/src/providers?ref=main",
+    "html_url": "https://github.com/jacxas/NAVEGADOR-X/tree/main/src/providers",
+    "git_url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/b6483c23af9701f655ca6b2aac0b5cb8303f7e97",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/jacxas/NAVEGADOR-X/contents/src/providers?ref=main",
+      "git": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/b6483c23af9701f655ca6b2aac0b5cb8303f7e97",
+      "html": "https://github.com/jacxas/NAVEGADOR-X/tree/main/src/providers"
+    }
+  },
+  {
+    "name": "test",
+    "path": "src/test",
+    "sha": "b90f1d77293b1648e5c38a0a856e55440d04f80e",
+    "size": 0,
+    "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/contents/src/test?ref=main",
+    "html_url": "https://github.com/jacxas/NAVEGADOR-X/tree/main/src/test",
+    "git_url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/b90f1d77293b1648e5c38a0a856e55440d04f80e",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/jacxas/NAVEGADOR-X/contents/src/test?ref=main",
+      "git": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/b90f1d77293b1648e5c38a0a856e55440d04f80e",
+      "html": "https://github.com/jacxas/NAVEGADOR-X/tree/main/src/test"
+    }
+  },
+  {
+    "name": "types",
+    "path": "src/types",
+    "sha": "7e4458af87f34d516d4338fe84efedf4be2189f0",
+    "size": 0,
+    "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/contents/src/types?ref=main",
+    "html_url": "https://github.com/jacxas/NAVEGADOR-X/tree/main/src/types",
+    "git_url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/7e4458af87f34d516d4338fe84efedf4be2189f0",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/jacxas/NAVEGADOR-X/contents/src/types?ref=main",
+      "git": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/trees/7e4458af87f34d516d4338fe84efedf4be2189f0",
+      "html": "https://github.com/jacxas/NAVEGADOR-X/tree/main/src/types"
+    }
+  },
+  {
+    "name": "vite-env.d.ts",
+    "path": "src/vite-env.d.ts",
+    "sha": "c324251f16a17636c234db0b960f49afb240d987",
+    "size": 233,
+    "url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/contents/src/vite-env.d.ts?ref=main",
+    "html_url": "https://github.com/jacxas/NAVEGADOR-X/blob/main/src/vite-env.d.ts",
+    "git_url": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/c324251f16a17636c234db0b960f49afb240d987",
+    "download_url": "https://raw.githubusercontent.com/jacxas/NAVEGADOR-X/main/src/vite-env.d.ts",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jacxas/NAVEGADOR-X/contents/src/vite-env.d.ts?ref=main",
+      "git": "https://api.github.com/repos/jacxas/NAVEGADOR-X/git/blobs/c324251f16a17636c234db0b960f49afb240d987",
+      "html": "https://github.com/jacxas/NAVEGADOR-X/blob/main/src/vite-env.d.ts"
+    }
+  }
+]

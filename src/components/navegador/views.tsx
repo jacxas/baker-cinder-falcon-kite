@@ -15,11 +15,11 @@ import {
   MODULES,
   PWAS,
   CATEGORIES,
-  RULES,
   SPEED_DIAL,
   VERSION,
   VPN_NODES,
   collectRules,
+  explainAddress,
   isBlocked,
   resolveUrl,
   searchCatalog,
@@ -122,6 +122,9 @@ function Dashboard() {
   const openApp = useBrowser((state) => state.openApp);
   const blockerOn = useBrowser((state) => state.blockerOn);
   const vpn = useBrowser((state) => state.vpnNode);
+  const tunnels = useBrowser((state) => state.tunnels);
+  const activeTunnelId = useBrowser((state) => state.activeTunnelId);
+  const tunnelName = tunnels.find((item) => item.id === activeTunnelId)?.name;
 
   const stats = [
     { label: "Pestañas", value: String(tabs) },
@@ -132,9 +135,9 @@ function Dashboard() {
 
   return (
     <Frame
-      kicker="Runtime OS"
-      title="Dashboard"
-      lede="El kernel de esta sesión: qué está abierto, qué se canceló y a dónde saltar."
+      kicker="habitación"
+      title="Estás aquí"
+      lede="Esto abre páginas, guarda lo que te gusta y esconde anuncios. El resto es cielo."
     >
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
         {stats.map((stat) => (
@@ -173,7 +176,7 @@ function Dashboard() {
             </li>
             <li className="flex justify-between gap-3">
               <span className="text-muted">VPN</span>
-              <span>{vpn ? VPN_NODES.find((node) => node.id === vpn)?.city : "sin túnel"}</span>
+              <span>{tunnelName ?? (vpn ? VPN_NODES.find((node) => node.id === vpn)?.city : "sin túnel")}</span>
             </li>
             <li className="flex justify-between gap-3">
               <span className="text-muted">Versión</span>
@@ -381,41 +384,184 @@ function Market() {
 function Vpn() {
   const node = useBrowser((state) => state.vpnNode);
   const setVpn = useBrowser((state) => state.setVpn);
+  const tunnels = useBrowser((state) => state.tunnels);
+  const activeId = useBrowser((state) => state.activeTunnelId);
+  const addTunnel = useBrowser((state) => state.addTunnel);
+  const removeTunnel = useBrowser((state) => state.removeTunnel);
+  const useTunnel = useBrowser((state) => state.useTunnel);
+  const [name, setName] = useState("");
+  const [scheme, setScheme] = useState<"socks5" | "http" | "https" | "openvpn" | "wireguard">("socks5");
+  const [host, setHost] = useState("");
+  const [port, setPort] = useState("1080");
+  const [user, setUser] = useState("");
+  const ports = { socks5: "1080", http: "8080", https: "443", openvpn: "1194", wireguard: "51820" };
+
   return (
     <Frame
-      kicker="Demostración"
-      title="VPN X"
-      lede="Elige un nodo para ver el estado en el dashboard. Esta edición no tuneliza tráfico: el aviso es el mismo que en el escritorio."
+      kicker="Túneles"
+      title="Los tuyos"
+      lede="Anota el servidor que ya tienes. Esta página lo recuerda y no abre el túnel: tu IP sigue igual."
     >
-      <Card className="border-warn/40">
-        <p className="text-sm leading-relaxed">
-          Panel de interfaz. Conectar no abre un túnel, no cambia tu IP y no sale de este navegador.
-        </p>
+      <Card>
+        <form
+          className="grid gap-3 sm:grid-cols-2"
+          onSubmit={(event) => {
+            event.preventDefault();
+            addTunnel({ name: name.trim() || host.trim(), scheme, host, port, user });
+            setName("");
+            setHost("");
+            setUser("");
+          }}
+        >
+          <label className="block text-sm">
+            Nombre
+            <input value={name} onChange={(event) => setName(event.target.value)} placeholder="Casa" className="mt-1 h-11 w-full rounded-control border border-line bg-elev px-3" />
+          </label>
+          <label className="block text-sm">
+            Tipo
+            <select
+              value={scheme}
+              onChange={(event) => {
+                const next = event.target.value as typeof scheme;
+                setScheme(next);
+                setPort(ports[next]);
+              }}
+              className="mt-1 h-11 w-full rounded-control border border-line bg-elev px-3"
+            >
+              <option value="socks5">SOCKS5</option>
+              <option value="http">HTTP</option>
+              <option value="https">HTTPS</option>
+              <option value="openvpn">OpenVPN</option>
+              <option value="wireguard">WireGuard</option>
+            </select>
+          </label>
+          <label className="block text-sm">
+            Servidor
+            <input value={host} onChange={(event) => setHost(event.target.value)} placeholder="vpn.ejemplo.com" className="mt-1 h-11 w-full rounded-control border border-line bg-elev px-3" />
+          </label>
+          <label className="block text-sm">
+            Puerto
+            <input value={port} onChange={(event) => setPort(event.target.value)} inputMode="numeric" className="mt-1 h-11 w-full rounded-control border border-line bg-elev px-3" />
+          </label>
+          <label className="block text-sm sm:col-span-2">
+            Usuario, si hace falta
+            <input value={user} onChange={(event) => setUser(event.target.value)} placeholder="opcional" className="mt-1 h-11 w-full rounded-control border border-line bg-elev px-3" />
+          </label>
+          <button type="submit" className="grad-fill h-11 rounded-control text-sm font-semibold text-on-grad sm:col-span-2">
+            Guardar túnel
+          </button>
+        </form>
       </Card>
-      <ul className="grid gap-3 sm:grid-cols-2">
-        {VPN_NODES.map((item) => {
-          const on = node === item.id;
-          return (
-            <li key={item.id}>
-              <button
-                type="button"
-                onClick={() => setVpn(on ? null : item.id)}
-                className={`flex w-full items-center justify-between rounded-card border px-4 py-4 text-left ${on ? "border-cyan bg-card" : "border-line bg-card"}`}
-              >
-                <span>
-                  <span className="block font-medium">{item.city}</span>
-                  <span className="block text-xs text-muted">{item.country}</span>
-                </span>
-                <span className="text-right">
-                  <span className="block font-mono text-sm">{item.ms} ms</span>
-                  <span className="block text-xs text-muted">{on ? "conectado" : "disponible"}</span>
-                </span>
-              </button>
-            </li>
-          );
-        })}
-      </ul>
+      {tunnels.length === 0 ? (
+        <p className="text-sm text-muted">Todavía no hay ninguno. SOCKS y HTTP quedan apuntados en Ajustes. OpenVPN y WireGuard los abres en su programa.</p>
+      ) : (
+        <ul className="grid gap-3">
+          {tunnels.map((item) => {
+            const on = item.id === activeId;
+            return (
+              <li key={item.id} className={`rounded-card border px-4 py-4 ${on ? "border-cyan bg-card" : "border-line bg-card"}`}>
+                <div className="flex flex-wrap items-start justify-between gap-3">
+                  <div className="min-w-0">
+                    <p className="font-medium">{item.name}</p>
+                    <p className="truncate font-mono text-xs text-muted">
+                      {item.scheme} · {item.host}:{item.port}
+                      {item.user ? ` · ${item.user}` : ""}
+                    </p>
+                  </div>
+                  <div className="flex gap-2">
+                    <button type="button" onClick={() => useTunnel(on ? null : item.id)} className="h-11 rounded-control border border-line px-4 text-sm">
+                      {on ? "Pausar" : "Usar"}
+                    </button>
+                    <button type="button" onClick={() => removeTunnel(item.id)} className="h-11 rounded-control border border-line px-4 text-sm">
+                      Quitar
+                    </button>
+                  </div>
+                </div>
+              </li>
+            );
+          })}
+        </ul>
+      )}
+      <Card>
+        <p className="text-sm font-medium">Ciudades de ejemplo</p>
+        <p className="mt-1 text-sm text-muted">No son servidores. Solo cambian la etiqueta del panel.</p>
+        <ul className="mt-3 grid gap-2 sm:grid-cols-2">
+          {VPN_NODES.map((item) => {
+            const on = node === item.id;
+            return (
+              <li key={item.id}>
+                <button
+                  type="button"
+                  onClick={() => setVpn(on ? null : item.id)}
+                  className={`flex h-11 w-full items-center justify-between rounded-control border px-3 text-left text-sm ${on ? "border-cyan" : "border-line"}`}
+                >
+                  <span>{item.city}</span>
+                  <span className="text-xs text-muted">{on ? "elegida" : item.country}</span>
+                </button>
+              </li>
+            );
+          })}
+        </ul>
+      </Card>
     </Frame>
+  );
+}
+
+function RuleCheck({
+  blockerOn,
+  rules,
+  allowHosts,
+  pageHost,
+}: {
+  blockerOn: boolean;
+  rules: ReturnType<typeof collectRules>;
+  allowHosts: string[];
+  pageHost: string;
+}) {
+  const [value, setValue] = useState("");
+  const result = explainAddress(value, rules, { blockerOn, allowHosts, pageHost });
+  const tone =
+    result.tone === "block" ? "text-magenta" : result.tone === "pass" ? "text-ok" : "text-fg";
+  const examples = [
+    { label: "Un anuncio", url: "https://ads.doubleclick.net/pagead/anuncio" },
+    { label: "Un rastreador", url: "https://www.googletagmanager.com/gtm.js" },
+    { label: "Del propio sitio", url: "https://lab.trackers/app.js" },
+  ];
+
+  return (
+    <Card>
+      <p className="text-sm font-semibold">¿Esto se bloquea?</p>
+      <p className="mt-1 text-sm text-muted">Pega una dirección. La respuesta es una frase, no una fórmula.</p>
+      <form
+        className="mt-3 flex flex-col gap-2 sm:flex-row"
+        onSubmit={(event) => event.preventDefault()}
+      >
+        <label className="sr-only" htmlFor="rule-check">Dirección a probar</label>
+        <input
+          id="rule-check"
+          value={value}
+          onChange={(event) => setValue(event.target.value)}
+          placeholder="https://ads.doubleclick.net/anuncio"
+          className="h-11 min-w-0 flex-1 rounded-control border border-line bg-elev px-3 text-sm"
+        />
+      </form>
+      <div className="mt-3 flex flex-wrap gap-2">
+        {examples.map((example) => (
+          <button
+            key={example.url}
+            type="button"
+            onClick={() => setValue(example.url)}
+            className="h-10 rounded-control border border-line px-3 text-sm"
+          >
+            {example.label}
+          </button>
+        ))}
+      </div>
+      <div className="mt-4 rounded-control bg-elev px-4 py-3">
+        <p className={`text-lg font-semibold ${tone}`}>{result.title}</p>
+        <p className="mt-1 text-sm leading-relaxed">{result.detail}</p>
+      </div>
+    </Card>
   );
 }
 
@@ -447,10 +593,11 @@ function Blocker() {
 
   return (
     <Frame
-      kicker="AdblockEngine"
+      kicker="Filtro"
       title="Bloqueador"
-      lede="Reglas por categoría, con terceros, excepciones y las que escribas tú. La bitácora dice cuál coincidió."
+      lede="Para anuncios y rastreadores. Arriba puedes probar cualquier dirección y leer la respuesta en una frase."
     >
+      <RuleCheck blockerOn={on} rules={rules} allowHosts={allowHosts} pageHost={siteHost} />
       <div className="grid gap-3 sm:grid-cols-3">
         <Card>
           <p className="text-xs tracking-widest text-muted uppercase">Estado</p>
@@ -469,7 +616,8 @@ function Blocker() {
         </Card>
       </div>
       <Card>
-        <p className="text-xs font-semibold tracking-widest text-muted uppercase">Categorías</p>
+        <p className="text-xs font-semibold tracking-widest text-muted uppercase">Qué filtrar</p>
+        <p className="mt-2 text-sm text-muted">Toca para apagar un grupo. Anuncios y rastreo son los que más se notan.</p>
         <div className="mt-3 flex flex-wrap gap-2">
           {CATEGORIES.map((category) => {
             const off = disabled.includes(category.id);
@@ -481,7 +629,7 @@ function Blocker() {
                 className={`h-11 rounded-control px-3 text-sm ${off ? "border border-line text-muted" : "border border-cyan"}`}
               >
                 {category.label}
-                {off ? " off" : ""}
+                {off ? " · apagado" : ""}
               </button>
             );
           })}
@@ -491,58 +639,60 @@ function Blocker() {
           onClick={() => toggleAllow(siteHost)}
           className="mt-3 h-11 rounded-control border border-line px-4 text-sm"
         >
-          {siteHost ? (allowed ? `Volver a filtrar ${siteHost}` : `Permitir ${siteHost}`) : "Abre un sitio del catálogo para permitir su dominio"}
+          {siteHost ? (allowed ? `Volver a filtrar ${siteHost}` : `Dejar pasar todo ${siteHost}`) : "Abre Aurora o el laboratorio si quieres dejar pasar un sitio entero"}
         </button>
       </Card>
       <Card>
-        <p className="text-xs font-semibold tracking-widest text-muted uppercase">Bitácora de esta pestaña</p>
+        <p className="text-xs font-semibold tracking-widest text-muted uppercase">Qué pasó en esta pestaña</p>
         {log.length === 0 ? (
-          <p className="mt-3 text-sm text-muted">Abre el laboratorio o Aurora. Al cambiar de pestaña se conserva la bitácora.</p>
+          <p className="mt-3 text-sm text-muted">Abre el laboratorio o Aurora. Al cambiar de pestaña esto se queda guardado.</p>
         ) : (
           <ul className="mt-3 divide-y divide-line">
-            {log.map((item) => (
+            {log.map((item) => {
+              const why = rules.find((rule) => rule.pattern === item.rule);
+              return (
               <li key={item.id} className="flex items-start justify-between gap-3 py-3">
                 <span className="min-w-0">
                   <span className="block truncate font-mono text-xs">{item.url}</span>
-                  <span className="text-xs text-muted">
-                    {item.kind} · {item.ms} ms
-                    {item.rule ? ` · ${item.rule}` : ""}
-                  </span>
+                  <span className="text-xs text-muted">{why && item.blocked ? why.note : item.kind}</span>
                 </span>
                 <span className={`shrink-0 text-xs font-semibold ${item.blocked ? "text-magenta" : "text-ok"}`}>
-                  {item.blocked ? "cancelada" : item.rule ? "excepción" : "permitida"}
+                  {item.blocked ? "bloqueada" : "pasa"}
                 </span>
               </li>
-            ))}
+              );
+            })}
           </ul>
         )}
       </Card>
       <Card>
+        <p className="text-sm font-semibold">Bloquear un sitio más</p>
+        <p className="mt-1 text-sm text-muted">Escribe el dominio. No hace falta ninguna sintaxis.</p>
         <form
-          className="flex flex-col gap-2 sm:flex-row"
+          className="mt-3 flex flex-col gap-2 sm:flex-row"
           onSubmit={(event) => {
             event.preventDefault();
             addRule(draft);
             setDraft("");
           }}
         >
-          <label className="sr-only" htmlFor="custom-rule">Nueva regla</label>
+          <label className="sr-only" htmlFor="custom-rule">Sitio a bloquear</label>
           <input
             id="custom-rule"
             value={draft}
             onChange={(event) => setDraft(event.target.value)}
-            placeholder="||ejemplo.com^ o */promo/*"
-            className="h-11 min-w-0 flex-1 rounded-control border border-line bg-elev px-3 font-mono text-sm"
+            placeholder="anuncios.ejemplo.com"
+            className="h-11 min-w-0 flex-1 rounded-control border border-line bg-elev px-3 text-sm"
           />
           <button type="submit" className="grad-fill h-11 rounded-control px-4 text-sm font-semibold text-on-grad">
-            Añadir
+            Bloquear
           </button>
         </form>
         {custom.length > 0 ? (
           <ul className="mt-3 space-y-2">
             {custom.map((rule) => (
               <li key={rule.id} className="flex items-center gap-2">
-                <span className="min-w-0 flex-1 truncate font-mono text-xs">{rule.pattern}</span>
+                <span className="min-w-0 flex-1 truncate text-sm">{rule.note}</span>
                 <button type="button" onClick={() => removeRule(rule.id)} className="h-10 rounded-control px-3 text-xs">
                   Quitar
                 </button>
@@ -550,32 +700,33 @@ function Blocker() {
             ))}
           </ul>
         ) : null}
-        <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-          <p className="text-xs font-semibold tracking-widest text-muted uppercase">
-            {RULES.length} de serie · {rules.length} activas
-          </p>
-          <input
-            value={filter}
-            onChange={(event) => setFilter(event.target.value)}
-            placeholder="Filtrar reglas"
-            className="h-11 rounded-control border border-line bg-elev px-3 text-sm sm:w-56"
-            aria-label="Filtrar reglas"
-          />
-        </div>
-        <ul className="mt-3 max-h-80 space-y-2 overflow-auto nx-scroll">
-          {shown.map((rule) => {
-            const off = disabled.includes(rule.category);
-            return (
-              <li key={rule.id} className={`flex items-baseline justify-between gap-3 rounded-control px-3 py-2 ${off ? "text-muted" : "bg-elev"}`}>
-                <span className="min-w-0">
-                  <span className="block truncate font-mono text-xs">{rule.pattern}</span>
-                  <span className="text-xs text-muted">{rule.note}</span>
-                </span>
-                <span className="shrink-0 text-xs uppercase">{CATEGORIES.find((item) => item.id === rule.category)?.label ?? "Tuya"}</span>
-              </li>
-            );
-          })}
-        </ul>
+        <details className="mt-4">
+          <summary className="cursor-pointer text-sm text-muted">Ver las {catalog.length} reglas, si te interesa el detalle</summary>
+          <div className="mt-3 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+            <p className="text-xs text-muted">{rules.length} activas</p>
+            <input
+              value={filter}
+              onChange={(event) => setFilter(event.target.value)}
+              placeholder="Buscar"
+              className="h-11 rounded-control border border-line bg-elev px-3 text-sm sm:w-56"
+              aria-label="Buscar reglas"
+            />
+          </div>
+          <ul className="mt-3 max-h-80 space-y-2 overflow-auto nx-scroll">
+            {shown.map((rule) => {
+              const off = disabled.includes(rule.category);
+              return (
+                <li key={rule.id} className={`flex items-baseline justify-between gap-3 rounded-control px-3 py-2 ${off ? "text-muted" : "bg-elev"}`}>
+                  <span className="min-w-0">
+                    <span className="block text-sm">{rule.note}</span>
+                    <span className="block truncate font-mono text-xs text-muted">{rule.pattern}</span>
+                  </span>
+                  <span className="shrink-0 text-xs">{CATEGORIES.find((item) => item.id === rule.category)?.label ?? "Tuya"}</span>
+                </li>
+              );
+            })}
+          </ul>
+        </details>
       </Card>
     </Frame>
   );
@@ -764,7 +915,7 @@ function SettingsPage() {
   const startDownload = useBrowser((state) => state.startDownload);
 
   return (
-    <Frame kicker="Ajustes" title="Esta sesión" lede="Tema, página de inicio y un perfil de proxy que se recuerda. La contraseña no se guarda.">
+    <Frame kicker="Ajustes" title="Esta sesión" lede="Tema, página de inicio y el proxy de un solo servidor. Si tienes varios, anótalos en VPN. La contraseña no se guarda.">
       <Card>
         <p className="text-xs font-semibold tracking-widest text-muted uppercase">Apariencia</p>
         <div className="mt-3 flex flex-wrap gap-2">
@@ -1037,7 +1188,7 @@ function SiteView({ site, article }: { site: Site; article: Article }) {
       {site.id === "lab" ? (
         <p className="mt-6 flex items-center gap-2 text-sm text-muted">
           <Shield className="size-4" aria-hidden />
-          El script propio y el anuncio de la casa entran por @@||lab.trackers^$~third-party. El resto, si es de otro dominio, se cancela.
+          Lo que es del propio laboratorio se ve. Lo que viene de otra empresa, si el bloqueador está activo, no.
         </p>
       ) : null}
     </article>

@@ -379,10 +379,10 @@ export const SITES: Site[] = [
         path: "/",
         title: "Laboratorio de rastreo",
         kicker: "Prueba",
-        standfirst: "Terceros cancelados. Lo que sirve el propio laboratorio pasa por la excepción.",
+        standfirst: "Esta página está llena de anuncios ajenos. Lo del propio laboratorio sí se ve.",
         paragraphs: [
-          "Cada solicitud se compara con el dominio del documento. Una regla con $third-party solo cuenta si el host es otro. La excepción @@||lab.trackers^$~third-party deja pasar app.js y el anuncio de la casa.",
-          "Una regla de ruta como */ads/* sí vería ese anuncio propio, pero la excepción gana. El resto —exchanges, píxeles y métricas— queda cancelado, y la bitácora dice qué regla lo hizo.",
+          "Abre el bloqueador y mira la lista de esta pestaña: lo que viene de otra empresa se para, y lo que sirve el laboratorio sigue.",
+          "Si quieres comprobar una dirección suelta, hay una caja arriba del bloqueador. Pega el enlace y te dice si se bloquea, en una frase.",
         ],
         ads: [
           { id: "l1", url: "https://ads.doubleclick.net/pagead/lab", label: "Display" },
@@ -609,6 +609,72 @@ export function decide(url: string, rules: Rule[], documentHost = "", allowHosts
 
 export function isBlocked(url: string, rules: Rule[], documentHost = "", allowHosts: string[] = []): boolean {
   return decide(url, rules, documentHost, allowHosts).blocked;
+}
+
+export type PlainCheck = {
+  tone: "block" | "pass" | "pause" | "ask";
+  title: string;
+  detail: string;
+  pattern: string | null;
+};
+
+function plainWhy(rule: Rule): string {
+  if (rule.category === "ads") return "Es publicidad.";
+  if (rule.category === "trackers") return "Sirve para seguirte entre páginas.";
+  if (rule.category === "social") return "Es un botón o un medidor de una red social.";
+  if (rule.category === "annoyance") return "Es un aviso o una ventana que se cuela.";
+  if (rule.category === "custom") return "La bloqueaste tú.";
+  return rule.note;
+}
+
+export function explainAddress(
+  raw: string,
+  rules: Rule[],
+  opts: { blockerOn: boolean; allowHosts: string[]; pageHost: string },
+): PlainCheck {
+  const text = raw.trim();
+  if (!text) {
+    return {
+      tone: "ask",
+      title: "Prueba una dirección",
+      detail: "Pega un enlace o toca un ejemplo. Te digo si se bloquearía.",
+      pattern: null,
+    };
+  }
+  const url = /^https?:\/\//i.test(text) ? text : `https://${text}`;
+  let host = "";
+  try {
+    host = new URL(url).hostname;
+  } catch {
+    return { tone: "ask", title: "No entendí esa dirección", detail: "Prueba con anuncios.ejemplo.com o un enlace completo.", pattern: null };
+  }
+  const ownSite = SITES.some((site) => host === site.host || host.endsWith(`.${site.host}`));
+  const onThisPage = Boolean(opts.pageHost) && (host === opts.pageHost || host.endsWith(`.${opts.pageHost}`));
+  const documentHost = ownSite || onThisPage ? host : opts.pageHost || "otra-pagina.example";
+  const decision = decide(url, rules, documentHost, opts.allowHosts);
+  const hit = rules.find((rule) => rule.pattern === decision.rule);
+  const spare = rules.find((rule) => rule.pattern === decision.exception);
+  const siteAllowed = opts.allowHosts.some((item) => documentHost === item || documentHost.endsWith(`.${item}`));
+
+  if (!opts.blockerOn) {
+    if (decision.blocked && hit) {
+      return { tone: "pause", title: "Se bloquearía", detail: `${plainWhy(hit)} Ahora el bloqueador está en pausa.`, pattern: hit.pattern };
+    }
+    return { tone: "pause", title: "Pasaría igual", detail: "Ni activándolo coincide con la lista.", pattern: null };
+  }
+  if (siteAllowed) {
+    return { tone: "pass", title: "Pasa", detail: "Dejaste este sitio fuera del filtro.", pattern: null };
+  }
+  if (decision.blocked && hit) {
+    return { tone: "block", title: "Se bloquea", detail: plainWhy(hit), pattern: hit.pattern };
+  }
+  if (spare && decision.rule) {
+    return { tone: "pass", title: "Pasa", detail: "Parece publicidad, pero es del propio sitio, así que se deja.", pattern: spare.pattern };
+  }
+  if (spare) {
+    return { tone: "pass", title: "Pasa", detail: "Es un archivo del propio sitio, no de un anunciante.", pattern: null };
+  }
+  return { tone: "pass", title: "Pasa", detail: "No está en la lista de anuncios ni de rastreo.", pattern: null };
 }
 
 function hashMs(url: string): number {

@@ -36,6 +36,19 @@ export type DownloadItem = {
   at: number;
 };
 
+export type TunnelScheme = "socks5" | "http" | "https" | "openvpn" | "wireguard";
+
+export type Tunnel = {
+  id: string;
+  name: string;
+  scheme: TunnelScheme;
+  host: string;
+  port: string;
+  user: string;
+};
+
+const TUNNEL_SCHEMES: TunnelScheme[] = ["socks5", "http", "https", "openvpn", "wireguard"];
+
 export type ProxyProfile = {
   enabled: boolean;
   scheme: "socks5" | "socks4" | "http" | "https";
@@ -99,6 +112,25 @@ function defaultTab(): Tab {
   return { id: "tab-home", url: "navegador://dashboard", title: "Dashboard", pinned: false, blocked: 0 };
 }
 
+function normalizeTunnel(raw: Tunnel): Tunnel[] {
+  if (!raw || typeof raw.host !== "string" || typeof raw.port !== "string") return [];
+  if (!TUNNEL_SCHEMES.includes(raw.scheme)) return [];
+  const host = raw.host.trim();
+  const port = String(raw.port).trim();
+  const n = Number(port);
+  if (!host || !Number.isInteger(n) || n < 1 || n > 65535) return [];
+  return [
+    {
+      id: raw.id || `tun-${host}-${port}`,
+      name: (raw.name || host).slice(0, 40),
+      scheme: raw.scheme,
+      host,
+      port,
+      user: typeof raw.user === "string" ? raw.user.slice(0, 80) : "",
+    },
+  ];
+}
+
 function normalizeTab(tab: Tab): Tab {
   return {
     id: tab.id,
@@ -129,6 +161,8 @@ export type BrowserState = {
   disabledCategories: RuleCategory[];
   allowHosts: string[];
   proxy: ProxyProfile;
+  tunnels: Tunnel[];
+  activeTunnelId: string | null;
   vpnNode: string | null;
   mineSim: boolean;
   extensions: string[];
@@ -171,6 +205,9 @@ export type BrowserState = {
   setTheme: (theme: "dark" | "light") => void;
   setHome: (home: BrowserState["home"]) => void;
   setProxy: (patch: Partial<ProxyProfile>) => void;
+  addTunnel: (input: Omit<Tunnel, "id">) => void;
+  removeTunnel: (id: string) => void;
+  useTunnel: (id: string | null) => void;
   setVpn: (id: string | null) => void;
   setMine: (on: boolean) => void;
   toggleExtension: (id: string) => void;
@@ -220,6 +257,8 @@ function persistable(state: BrowserState) {
     allowHosts: state.allowHosts,
     closedTabs: state.closedTabs.slice(0, 12),
     proxy: { ...state.proxy, password: "" },
+    tunnels: state.tunnels,
+    activeTunnelId: state.activeTunnelId,
     vpnNode: state.vpnNode,
     extensions: state.extensions,
     installed: state.installed,
@@ -324,6 +363,8 @@ export const useBrowser = create<BrowserState>((set, get) => ({
   disabledCategories: [],
   allowHosts: [],
   proxy: { enabled: false, scheme: "socks5", host: "", port: "1080", user: "", password: "" },
+  tunnels: [],
+  activeTunnelId: null,
   vpnNode: null,
   mineSim: false,
   extensions: [],
@@ -380,6 +421,8 @@ export const useBrowser = create<BrowserState>((set, get) => ({
             ...data.proxy,
             password: "",
           },
+          tunnels: Array.isArray(data.tunnels) ? data.tunnels.flatMap(normalizeTunnel) : [],
+          activeTunnelId: data.activeTunnelId ?? null,
           messages: data.messages ?? get().messages,
           closedTabs: data.closedTabs ?? [],
           customRules: data.customRules ?? [],
@@ -678,23 +721,33 @@ export const useBrowser = create<BrowserState>((set, get) => ({
   },
 
   addCustomRule: (pattern) => {
-    const clean = pattern.trim();
-    if (clean.length < 3 || clean.length > 180) {
-      set({ notice: "La regla tiene que ser más concreta" });
+    const raw = pattern.trim();
+    const looksLikePattern = /[|*^@]/.test(raw) || raw.includes("/");
+    let clean = raw;
+    let label = raw;
+    if (!looksLikePattern) {
+      label = raw.replace(/^https?:\/\//i, "").split("/")[0].replace(/:\d+$/, "").toLowerCase();
+      if (!label.includes(".") || label.length < 3) {
+        set({ notice: "Escribe un sitio, por ejemplo anuncios.ejemplo.com" });
+        return;
+      }
+      clean = `||${label}^`;
+    } else if (clean.length < 3 || clean.length > 180) {
+      set({ notice: "Esa regla es demasiado corta o demasiado larga" });
       return;
     }
     const state = get();
     const known = [...RULES, ...state.customRules].some((rule) => rule.pattern === clean);
     if (known) {
-      set({ notice: "Esa regla ya está" });
+      set({ notice: "Eso ya está bloqueado" });
       return;
     }
     set({
       customRules: [
-        { id: uid("rule"), pattern: clean, note: "Regla tuya", category: "custom" },
+        { id: uid("rule"), pattern: clean, note: looksLikePattern ? "Regla tuya" : label, category: "custom" },
         ...state.customRules,
       ],
-      notice: "Regla añadida",
+      notice: looksLikePattern ? "Regla añadida" : `${label} queda bloqueado`,
     });
     get().reload();
   },
@@ -780,11 +833,72 @@ export const useBrowser = create<BrowserState>((set, get) => ({
       return { proxy };
     }),
 
-  setVpn: (id) =>
-    set({
-      vpnNode: id,
-      notice: id ? "Nodo de demostración conectado. No hay túnel real." : "VPN de demostración apagada",
+  addTunnel: (input) => {
+    const [tunnel] = normalizeTunnel({ ...input, id: uid("tun") });
+    if (!tunnel) {
+      set({ notice: "Hace falta un servidor y un puerto entre 1 y 65535" });
+      return;
+    }
+    set((state) => ({
+      tunnels: [tunnel, ...state.tunnels].slice(0, 20),
+      notice: `${tunnel.name} quedó guardado`,
+    }));
+  },
+
+  removeTunnel: (id) =>
+    set((state) => {
+      const current = state.tunnels.find((item) => item.id === id);
+      const dropping = state.activeTunnelId === id;
+      return {
+        tunnels: state.tunnels.filter((item) => item.id !== id),
+        activeTunnelId: dropping ? null : state.activeTunnelId,
+        proxy: dropping ? { ...state.proxy, enabled: false } : state.proxy,
+        notice: current ? `${current.name} eliminado` : "Túnel eliminado",
+      };
     }),
+
+  useTunnel: (id) =>
+    set((state) => {
+      if (!id || state.activeTunnelId === id) {
+        return {
+          activeTunnelId: null,
+          proxy: { ...state.proxy, enabled: false },
+          notice: "Túnel en pausa",
+        };
+      }
+      const tunnel = state.tunnels.find((item) => item.id === id);
+      if (!tunnel) return { notice: "Ese túnel ya no está" };
+      const proxyScheme = tunnel.scheme === "http" || tunnel.scheme === "https" || tunnel.scheme === "socks5" ? tunnel.scheme : null;
+      return {
+        activeTunnelId: id,
+        vpnNode: null,
+        proxy: proxyScheme
+          ? {
+              enabled: true,
+              scheme: proxyScheme,
+              host: tunnel.host,
+              port: tunnel.port,
+              user: tunnel.user,
+              password: "",
+            }
+          : { ...state.proxy, enabled: false },
+        notice: proxyScheme
+          ? `${tunnel.name} quedó apuntado. Esta página no conecta sola.`
+          : `${tunnel.name} anotado. Ábrelo en su programa.`,
+      };
+    }),
+
+  setVpn: (id) =>
+    set((state) =>
+      id
+        ? {
+            vpnNode: id,
+            activeTunnelId: null,
+            proxy: { ...state.proxy, enabled: false },
+            notice: "Ciudad de ejemplo. No hay túnel real.",
+          }
+        : { vpnNode: null, notice: "Ejemplo apagado" },
+    ),
 
   setMine: (on) => set({ mineSim: on }),
 

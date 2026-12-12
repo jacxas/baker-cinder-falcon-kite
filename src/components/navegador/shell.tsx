@@ -26,7 +26,7 @@ import {
   Sun,
   X,
 } from "lucide-react";
-import { SPEED_DIAL, VERSION, resolveUrl, searchCatalog } from "@/lib/navegador/data";
+import { SPEED_DIAL, resolveUrl, searchCatalog } from "@/lib/navegador/data";
 import { activeTab, useBrowser } from "@/lib/navegador/store";
 import { ChatThread, StandaloneApp, Viewport, xrayLines } from "@/components/navegador/views";
 
@@ -113,7 +113,9 @@ export function BrowserShell() {
   if (appMode) return <StandaloneApp />;
 
   return (
-    <div className="flex h-dvh flex-col overflow-hidden bg-canvas text-fg">
+    <div className="nx-room relative flex h-dvh flex-col overflow-hidden bg-canvas text-fg">
+      <div className="nx-blob nx-blob-a" aria-hidden />
+      <div className="nx-blob nx-blob-b" aria-hidden />
       <TitleBar />
       <div className="flex min-h-0 flex-1">
         <Sidebar />
@@ -138,6 +140,21 @@ export function BrowserShell() {
   );
 }
 
+function Whisper() {
+  const lines = [
+    "el cielo de esta pestaña está raro",
+    "alguien dejó la luz magenta",
+    "no es Chrome. se nota",
+    "hoy el filtro tiene opiniones",
+  ];
+  const [index, setIndex] = useState(0);
+  useEffect(() => {
+    const id = window.setInterval(() => setIndex((current) => (current + 1) % lines.length), 6000);
+    return () => window.clearInterval(id);
+  }, [lines.length]);
+  return <p className="ml-auto hidden max-w-64 truncate text-xs text-muted sm:block">{lines[index]}</p>;
+}
+
 function TitleBar() {
   const setPanel = useBrowser((state) => state.setPanel);
   return (
@@ -146,14 +163,14 @@ function TitleBar() {
         <Menu className="size-5" />
       </button>
       <div className="flex items-center gap-2">
-        <span className="grid size-7 place-items-center rounded-md grad-fill text-sm font-bold text-on-grad" aria-hidden>
+        <span className="nx-mark grid size-7 place-items-center rounded-md grad-fill text-sm font-bold text-on-grad" aria-hidden>
           X
         </span>
         <p className="text-sm font-semibold tracking-tight">
           Navegador <span className="grad-text">X</span>
         </p>
       </div>
-      <p className="ml-auto hidden font-mono text-xs text-muted sm:block">{VERSION}</p>
+      <Whisper />
     </header>
   );
 }
@@ -715,13 +732,16 @@ function StatusBar() {
   const latency = useBrowser((state) => state.extensions.includes("latency"));
   const loadMs = useBrowser((state) => state.loadMs);
   const vpn = useBrowser((state) => state.vpnNode);
+  const tunnelId = useBrowser((state) => state.activeTunnelId);
+  const tunnels = useBrowser((state) => state.tunnels);
+  const tunnel = tunnels.find((item) => item.id === tunnelId);
   return (
     <footer className="flex h-9 shrink-0 items-center gap-3 overflow-hidden border-t border-line px-3 font-mono text-xs text-muted">
       <span className="truncate">{blockerOn ? `bloqueador ${total}` : "bloqueador en pausa"}</span>
       <span className="hidden sm:inline">{theme === "dark" ? "Dark Space" : "Light Aura"}</span>
-      {vpn ? <span>vpn demo</span> : null}
+      {tunnel ? <span className="truncate">{tunnel.name}</span> : vpn ? <span>ejemplo</span> : null}
       {latency ? <span>{loadMs ? `${loadMs} ms` : "midiendo"}</span> : null}
-      <span className="ml-auto hidden md:inline">edición web</span>
+      <span className="ml-auto hidden md:inline">habitación abierta</span>
     </footer>
   );
 }
